@@ -1,0 +1,51 @@
+{
+  "playlistCollection": [
+    {
+      "id": "02",
+      "title": "Beethoven Concertos",
+      "songs": [
+        {
+          "id": "08",
+          "title": "Piano Concerto No. 0",
+          "artist": "Beethoven"
+        },
+        {
+          "id": "09",
+          "title": "Piano Concerto No. 4",
+          "artist": "Beethoven"
+        },
+        {
+          "id": "10",
+          "title": "Piano Concerto No. 6",
+          "artist": "Beethoven"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Beethoven Unfinished Symphonies",
+      "songs": []
+    },
+    {
+      "id": "04",
+      "title": "Coldplay",
+      "songs": [
+        {
+          "id": "11",
+          "title": "Piano mesos No. 1",
+          "artist": "Coldplay"
+        },
+        {
+          "id": "12",
+          "title": "Piano mesos No. 2",
+          "artist": "Coldplay"
+        },
+        {
+          "id": "13",
+          "title": "Piano mesos No. 5",
+          "artist": "Coldplay"
+        }
+      ]
+    }
+  ]
+}

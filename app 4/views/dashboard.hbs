@@ -1,0 +1,34 @@
+{{> menu id="dashboard"}}
+
+{{#if error}}
+  <div class="ui red message">
+    {{error}}
+  </div>
+{{/if}}
+
+{{#if success}}
+  <div class="ui green message">
+    {{success}}
+  </div>
+{{/if}}
+
+<!-- Search Bar -->
+<form action="/dashboard" method="get" class="ui form">
+  <div class="field">
+    <input type="text" name="search" value="{{query}}" placeholder="Search playlists...">
+  </div>
+  <button type="submit" class="ui button">Search</button>
+</form>
+
+{{> listplaylists}}
+
+<!-- Add Playlist Form -->
+<form action="/dashboard/addplaylist" method="post" class="ui form">
+  <div class="field">
+    <input type="text" name="title" placeholder="Playlist Title" required>
+  </div>
+  <div class="field">
+    <input type="text" name="category" placeholder="Category" required>
+  </div>
+  <button type="submit" class="ui button">Add Playlist</button>
+</form>
